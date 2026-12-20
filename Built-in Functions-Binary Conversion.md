@@ -14,6 +14,7 @@ a = 16
 print(bin(a))
 
 ## Output
+
 <img width="218" height="36" alt="image" src="https://github.com/user-attachments/assets/05ad94b3-0e18-4817-8602-2473a656e025" />
 
 
