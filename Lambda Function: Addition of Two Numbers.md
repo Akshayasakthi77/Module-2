@@ -18,6 +18,7 @@ f = lambda a, b: a + b
 print("Sum:", f(a, b))
 
 ## Output
+
 <img width="338" height="62" alt="image" src="https://github.com/user-attachments/assets/c931a5ce-60f9-46f4-9271-0f185e427fa5" />
 
 ## Result
